@@ -1,0 +1,1 @@
+LiT: Delving into a Simple Linear Diffusion Transformer for Image Generation
