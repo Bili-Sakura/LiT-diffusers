@@ -1,0 +1,17 @@
+# pyc
+__pycache__/
+
+# DiT
+
+class2image/visualization/
+class2image/visualization_register/
+class2image/visualization_bn/
+class2image/visualization_free/
+class2image/gpumem/
+class2image/gpumem_scripts/
+class2image/latency_results/
+class2image/diffusion_distillation/
+class2image/thr_scripts/
+class2image/slurm/
+class2image/slurm_eval/
+
