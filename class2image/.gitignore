@@ -7,6 +7,17 @@ teacher/
 results/
 samples/
 
+visualization/
+visualization_register/
+visualization_bn/
+visualization_free/
+gpumem/
+gpumem_scripts/
+latency_results/
+diffusion_distillation/
+thr_scripts/
+
+
 visualization/attention/
 visualization/dft_analysis/
 visualization/feat_div_analysis/
