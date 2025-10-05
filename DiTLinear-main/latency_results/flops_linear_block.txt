@@ -1,0 +1,329 @@
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+DiT-S: Total Params for 12 layers: 7.102464 MParams
+DiT-S: Total MACs for 12 layers: 2.069102592 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 201, MODEL 101 Small: Total Params for 12 layers: 7.202304 MParams
+MODEL 201, MODEL 101 Small: Total MACs for 12 layers: 3.201564672 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 202, MODEL 102 Small: Total Params for 12 layers: 7.1424 MParams
+MODEL 202, MODEL 102 Small: Total MACs for 12 layers: 2.522087424 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 203, MODEL 103 Small: Total Params for 12 layers: 7.122432 MParams
+MODEL 203, MODEL 103 Small: Total MACs for 12 layers: 2.295595008 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 204, MODEL 104 Small: Total Params for 12 layers: 7.102464 MParams
+MODEL 204, MODEL 104 Small: Total MACs for 12 layers: 2.069102592 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 205, MODEL 105 Small: Total Params for 12 layers: 7.09248 MParams
+MODEL 205, MODEL 105 Small: Total MACs for 12 layers: 1.955856384 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 206, MODEL 106 Small: Total Params for 12 layers: 7.087488 MParams
+MODEL 206, MODEL 106 Small: Total MACs for 12 layers: 1.89923328 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 207, MODEL 107 Small: Total Params for 12 layers: 7.084992 MParams
+MODEL 207, MODEL 107 Small: Total MACs for 12 layers: 1.870921728 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 208, MODEL 108 Small: Total Params for 12 layers: 7.083744 MParams
+MODEL 208, MODEL 108 Small: Total MACs for 12 layers: 1.856765952 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 209, MODEL 109 Small: Total Params for 12 layers: 7.08312 MParams
+MODEL 209, MODEL 109 Small: Total MACs for 12 layers: 1.849688064 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 210, MODEL 110 Small: Total Params for 12 layers: 7.082808 MParams
+MODEL 210, MODEL 110 Small: Total MACs for 12 layers: 1.84614912 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+DiT-B: Total Params for 12 layers: 28.340736 MParams
+DiT-B: Total MACs for 12 layers: 7.76208384 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 201, MODEL 101 Base: Total Params for 12 layers: 28.560384 MParams
+MODEL 201, MODEL 101 Base: Total MACs for 12 layers: 12.744916992 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 202, MODEL 102 Base: Total Params for 12 layers: 28.440576 MParams
+MODEL 202, MODEL 102 Base: Total MACs for 12 layers: 10.027008 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 203, MODEL 103 Base: Total Params for 12 layers: 28.40064 MParams
+MODEL 203, MODEL 103 Base: Total MACs for 12 layers: 9.121038336 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 204, MODEL 104 Base: Total Params for 12 layers: 28.360704 MParams
+MODEL 204, MODEL 104 Base: Total MACs for 12 layers: 8.215068672 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 205, MODEL 105 Base: Total Params for 12 layers: 28.340736 MParams
+MODEL 205, MODEL 105 Base: Total MACs for 12 layers: 7.76208384 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 206, MODEL 106 Base: Total Params for 12 layers: 28.330752 MParams
+MODEL 206, MODEL 106 Base: Total MACs for 12 layers: 7.535591424 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 207, MODEL 107 Base: Total Params for 12 layers: 28.32576 MParams
+MODEL 207, MODEL 107 Base: Total MACs for 12 layers: 7.422345216 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 208, MODEL 108 Base: Total Params for 12 layers: 28.323264 MParams
+MODEL 208, MODEL 108 Base: Total MACs for 12 layers: 7.365722112 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 209, MODEL 109 Base: Total Params for 12 layers: 28.322016 MParams
+MODEL 209, MODEL 109 Base: Total MACs for 12 layers: 7.33741056 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 210, MODEL 110 Base: Total Params for 12 layers: 28.321392 MParams
+MODEL 210, MODEL 110 Base: Total MACs for 12 layers: 7.323254784 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 211, MODEL 111 Base: Total Params for 12 layers: 28.32108 MParams
+MODEL 211, MODEL 111 Base: Total MACs for 12 layers: 7.316176896 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+DiT-L: Total Params for 24 layers: 100.727808 MParams
+DiT-L: Total MACs for 24 layers: 27.141341184 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 201, MODEL 101 Large: Total Params for 24 layers: 101.326848 MParams
+MODEL 201, MODEL 101 Large: Total MACs for 24 layers: 45.260734464 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 202, MODEL 102 Large: Total Params for 24 layers: 101.00736 MParams
+MODEL 202, MODEL 102 Large: Total MACs for 24 layers: 35.597058048 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 203, MODEL 103 Large: Total Params for 24 layers: 100.847616 MParams
+MODEL 203, MODEL 103 Large: Total MACs for 24 layers: 30.76521984 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 204, MODEL 104 Large: Total Params for 24 layers: 100.767744 MParams
+MODEL 204, MODEL 104 Large: Total MACs for 24 layers: 28.349300736 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 205, MODEL 105 Large: Total Params for 24 layers: 100.727808 MParams
+MODEL 205, MODEL 105 Large: Total MACs for 24 layers: 27.141341184 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 206, MODEL 106 Large: Total Params for 24 layers: 100.70784 MParams
+MODEL 206, MODEL 106 Large: Total MACs for 24 layers: 26.537361408 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 207, MODEL 107 Large: Total Params for 24 layers: 100.697856 MParams
+MODEL 207, MODEL 107 Large: Total MACs for 24 layers: 26.23537152 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 208, MODEL 108 Large: Total Params for 24 layers: 100.692864 MParams
+MODEL 208, MODEL 108 Large: Total MACs for 24 layers: 26.084376576 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 209, MODEL 109 Large: Total Params for 24 layers: 100.690368 MParams
+MODEL 209, MODEL 109 Large: Total MACs for 24 layers: 26.008879104 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 210, MODEL 110 Large: Total Params for 24 layers: 100.68912 MParams
+MODEL 210, MODEL 110 Large: Total MACs for 24 layers: 25.971130368 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 211, MODEL 111 Large: Total Params for 24 layers: 100.688496 MParams
+MODEL 211, MODEL 111 Large: Total MACs for 24 layers: 25.952256 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+DiT-XL: Total Params for 28 layers: 148.72032 MParams
+DiT-XL: Total MACs for 28 layers: 40.0490496 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 201, MODEL 101 XLarge: Total Params for 28 layers: 149.50656 MParams
+MODEL 201, MODEL 101 XLarge: Total MACs for 28 layers: 66.80346624 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 202, MODEL 102 XLarge: Total Params for 28 layers: 149.087232 MParams
+MODEL 202, MODEL 102 XLarge: Total MACs for 28 layers: 52.534444032 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 203, MODEL 103 XLarge: Total Params for 28 layers: 148.877568 MParams
+MODEL 203, MODEL 103 XLarge: Total MACs for 28 layers: 45.399932928 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 204, MODEL 104 XLarge: Total Params for 28 layers: 148.772736 MParams
+MODEL 204, MODEL 104 XLarge: Total MACs for 28 layers: 41.832677376 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 205, MODEL 105 XLarge: Total Params for 28 layers: 148.72032 MParams
+MODEL 205, MODEL 105 XLarge: Total MACs for 28 layers: 40.0490496 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 206, MODEL 106 XLarge: Total Params for 28 layers: 148.6912 MParams
+MODEL 206, MODEL 106 XLarge: Total MACs for 28 layers: 39.05814528 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 207, MODEL 107 XLarge: Total Params for 28 layers: 148.679552 MParams
+MODEL 207, MODEL 107 XLarge: Total MACs for 28 layers: 38.661783552 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 208, MODEL 108 XLarge: Total Params for 28 layers: 148.673728 MParams
+MODEL 208, MODEL 108 XLarge: Total MACs for 28 layers: 38.463602688 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 209, MODEL 109 XLarge: Total Params for 28 layers: 148.670816 MParams
+MODEL 209, MODEL 109 XLarge: Total MACs for 28 layers: 38.364512256 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 210, MODEL 110 XLarge: Total Params for 28 layers: 148.66936 MParams
+MODEL 210, MODEL 110 XLarge: Total MACs for 28 layers: 38.31496704 GMACs
+Linear Attention kernel_function<class 'torch.nn.modules.activation.ReLU'> kernel_size5
+[INFO] Register count_linear() for <class 'torch.nn.modules.linear.Linear'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.dropout.Dropout'>.
+[INFO] Register count_convNd() for <class 'torch.nn.modules.conv.Conv2d'>.
+[INFO] Register zero_ops() for <class 'torch.nn.modules.activation.ReLU'>.
+MODEL 211, MODEL 111 XLarge: Total Params for 28 layers: 148.668632 MParams
+MODEL 211, MODEL 111 XLarge: Total MACs for 28 layers: 38.290194432 GMACs

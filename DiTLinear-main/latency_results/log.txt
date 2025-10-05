@@ -1,0 +1,30 @@
+[[34m2024-04-20 20:29:31[0m] Latency directory created at latency_results
+[[34m2024-04-20 20:29:31[0m] Create model
+[[34m2024-04-20 20:29:50[0m] Start testing latency
+[[34m2024-04-20 20:29:56[0m] latency averaged with 30 times (ms)
+[[34m2024-04-20 20:30:10[0m] Model0: sample an image latency 450.9085496266683
+[[34m2024-04-20 20:30:16[0m] latency averaged with 30 times (ms)
+[[34m2024-04-20 20:30:34[0m] Model1: sample an image latency 602.1062612533569
+[[34m2024-04-20 20:30:40[0m] latency averaged with 30 times (ms)
+[[34m2024-04-20 20:31:01[0m] Model2: sample an image latency 679.8978169759115
+[[34m2024-04-20 20:31:09[0m] latency averaged with 30 times (ms)
+[[34m2024-04-20 20:31:34[0m] Model3: sample an image latency 820.0956265131632
+[[34m2024-04-20 20:31:50[0m] latency averaged with 30 times (ms)
+[[34m2024-04-20 20:32:39[0m] Model4: sample an image latency 1636.6770426432292
+[[34m2024-04-20 20:32:56[0m] latency averaged with 30 times (ms)
+[[34m2024-04-20 20:33:47[0m] Model5: sample an image latency 1688.0958557128906
+[[34m2024-04-20 20:34:04[0m] latency averaged with 30 times (ms)
+[[34m2024-04-20 20:34:57[0m] Model6: sample an image latency 1755.7569821675618
+[[34m2024-04-20 20:35:15[0m] latency averaged with 30 times (ms)
+[[34m2024-04-20 20:36:09[0m] Model7: sample an image latency 1794.3692048390706
+[[34m2024-04-20 20:36:28[0m] latency averaged with 30 times (ms)
+[[34m2024-04-20 20:37:25[0m] Model8: sample an image latency 1918.6758677164714
+[[34m2024-04-20 20:37:47[0m] latency averaged with 30 times (ms)
+[[34m2024-04-20 20:38:54[0m] Model9: sample an image latency 2209.6115589141846
+[[34m2024-04-20 20:39:16[0m] latency averaged with 30 times (ms)
+[[34m2024-04-20 20:40:24[0m] Model10: sample an image latency 2253.044104576111
+[[34m2024-04-20 20:40:48[0m] latency averaged with 30 times (ms)
+[[34m2024-04-20 20:41:59[0m] Model11: sample an image latency 2369.836242993673
+[[34m2024-04-20 20:42:23[0m] latency averaged with 30 times (ms)
+[[34m2024-04-20 20:43:37[0m] Whole: sample an image latency 2463.434545199076
+[[34m2024-04-20 20:43:37[0m] Latency testing done
