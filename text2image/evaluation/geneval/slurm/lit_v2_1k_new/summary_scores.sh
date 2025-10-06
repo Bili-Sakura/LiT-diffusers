@@ -1,0 +1,1 @@
+python evaluation/summary_scores.py "/share/project/wangjiahao/Evaluation/geneval/results_folder/lit_v2_1k_new/results.jsonl"

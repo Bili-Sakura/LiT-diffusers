@@ -1,0 +1,1 @@
+python evaluation/summary_scores.py "/share/project/wangjiahao/LAR/evaluations/geneval/results_folder/linearnova-d48w1536-sdxl28m-cfg7-finetune-nova-300000-rewrite/results.jsonl"
