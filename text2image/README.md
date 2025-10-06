@@ -222,7 +222,8 @@ python scripts/interface_linear_8_bits_text_16_bits_diff_win.py --model_path out
 
 We provide an offline deployment demo:
 
-<video src="https://www.youtube.com/watch?v=noOcUF76ExI"></video>
+
+[![Watch the video](https://img.youtube.com/vi/noOcUF76ExI/0.jpg)](https://www.youtube.com/watch?v=noOcUF76ExI&t=1s)
 
 
 
