@@ -1,124 +1,50 @@
-<p align="center">
-  <img src="asset/logo-sigma.png"  height=120>
-</p>
+# LiT: Delving into a Simple Linear Diffusion Transformer for Image Generation<br><sub>For Text-to-image Generation</sub>
 
-### <div align="center">👉 PixArt-Σ: Weak-to-Strong Training of Diffusion Transformer for 4K Text-to-Image Generation<div> 
+This page provides a simple PyTorch implementation of our LiT for text-to-image generation.
 
-<div align="center">
-  <a href="https://pixart-alpha.github.io/PixArt-sigma-project/"><img src="https://img.shields.io/static/v1?label=Project%20Page&message=Github&color=blue&logo=github-pages"></a> &ensp;
-  <a href="https://arxiv.org/abs/2403.04692"><img src="https://img.shields.io/static/v1?label=Paper&message=Arxiv:Sigma&color=red&logo=arxiv"></a> &ensp;
-  <a href="https://huggingface.co/spaces/PixArt-alpha/PixArt-Sigma"><img src="https://img.shields.io/static/v1?label=Demo&message=HuggingFace&color=yellow"></a> &ensp;
-  <a href="https://discord.gg/rde6eaE5Ta"><img src="https://img.shields.io/static/v1?label=Discuss&message=Discord&color=purple&logo=discord"></a> &ensp;
 
-</div>
 
----
-This repo contains PyTorch model definitions, pre-trained weights and inference/sampling code for our paper exploring 
-Weak-to-Strong Training of Diffusion Transformer for 4K Text-to-Image Generation. You can find more visualizations on our [project page](https://pixart-alpha.github.io/PixArt-sigma-project/).
 
-> [**PixArt-Σ: Weak-to-Strong Training of Diffusion Transformer for 4K Text-to-Image Generation**](https://github.com/PixArt-alpha/PixArt-sigma)<br>
-> [Junsong Chen*](https://lawrence-cj.github.io/), [Chongjian Ge*](https://chongjiange.github.io/), 
-> [Enze Xie*](https://xieenze.github.io/)&#8224;,
-> [Yue Wu*](https://yuewuhkust.github.io/),
-> [Lewei Yao](https://scholar.google.com/citations?user=hqDyTg8AAAAJ&hl=zh-CN&oi=ao),
-> [Xiaozhe Ren](https://scholar.google.com/citations?user=3t2j87YAAAAJ&hl=en), [Zhongdao Wang](https://zhongdao.github.io/), 
-> [Ping Luo](http://luoping.me/), 
-> [Huchuan Lu](https://scholar.google.com/citations?hl=en&user=D3nE0agAAAAJ), 
-> [Zhenguo Li](https://scholar.google.com/citations?user=XboZC1AAAAAJ)
-> <br>Huawei Noah’s Ark Lab, DLUT, HKU, HKUST<br>
+# Setup
 
----
-##  Welcome everyone to contribute🔥🔥!!
-Learning from the previous [PixArt-α](https://github.com/PixArt-alpha/PixArt-alpha) project, 
-we will try to keep this repo as simple as possible so that everyone in the PixArt community can use it.
+You can download our repo:
 
----
-## Breaking News 🔥🔥!!
-- (🔥 New) Apr. 24, 2024. 💥 [🧨 diffusers](https://github.com/huggingface/diffusers/pull/7654) support us now! Congrats!🎉. Remember to update your [diffusers checkpoint](https://huggingface.co/PixArt-alpha/PixArt-Sigma-XL-2-2K-MS/tree/main/transformer) once to make it available.
-- (🔥 New) Apr. 24, 2024. 💥 [LoRA code](asset/docs/pixart_lora.md) is released!!
-- (✅ New) Apr. 23, 2024. 💥 [PixArt-Σ 2K ckpt](#12-download-pretrained-checkpoint) is released!!
-- (✅ New) Apr. 16, 2024. 💥 [PixArt-Σ Online Demo](https://huggingface.co/spaces/PixArt-alpha/PixArt-Sigma) is available!!
-- (✅ New) Apr. 16, 2024. 💥 PixArt-α-DMD One Step Generator [training code](asset/docs/pixart_dmd.md) are all released!
-- (✅ New) Apr. 11, 2024. 💥 [PixArt-Σ Demo](#3-pixart-demo) & [PixArt-Σ Pipeline](#2-integration-in-diffusers)! PixArt-Σ supports `🧨 diffusers` using [patches](scripts/diffusers_patches.py) for fast experience!
-- (✅ New) Apr. 10, 2024. 💥 PixArt-α-DMD one step sampler [demo code](app/app_pixart_dmd.py) & [PixArt-α-DMD checkpoint](https://huggingface.co/PixArt-alpha/PixArt-Alpha-DMD-XL-2-512x512) 512px are released!
-- (✅ New) Apr. 9, 2024. 💥 [PixArt-Σ checkpoint](https://huggingface.co/PixArt-alpha/PixArt-Sigma/blob/main/PixArt-Sigma-XL-2-1024-MS.pth) 1024px is released!
-- (✅ New) Apr. 6, 2024. 💥 [PixArt-Σ checkpoint](https://huggingface.co/PixArt-alpha/PixArt-Sigma/tree/main) 256px & 512px are released!
-- (✅ New) Mar. 29, 2024. 💥 [PixArt-Σ](https://pixart-alpha.github.io/PixArt-sigma-project/) training & inference code & toy data are released!!!
+```bash
+git clone https://github.com/techmonsterwang/LiT.git
+cd LiT
+```
 
----
-## Contents
--Main
-* [Weak-to-Strong](#-compare-with-pixart-α)
-* [Training](#-how-to-train)
-* [Inference](#-how-to-test)
-* [Use diffusers](#2-integration-in-diffusers)
-* [Launch Demo](#3-pixart-demo)
-* [Available Models](#-available-models)
 
--Guidance
-* [Feature extraction* (Optional)](asset/docs/data_feature_extraction.md)
-* [One step Generation (DMD)](asset/docs/pixart_dmd.md)
-* [LoRA & DoRA](asset/docs/pixart_lora.md)
-* [LCM: coming soon]
-* [ControlNet: coming soon]
-* [ComfyUI: coming soon]
-* [Data reformat* (Optional)](asset/docs/convert_image2json.md)
-
--Others
-* [Acknowledgement](#acknowledgements)
-* [Citation](#bibtex)
-* [TODO](#to-do-list)
----
-
-# 🆚 Compare with [PixArt-α](https://github.com/PixArt-alpha/PixArt-alpha)
-
-| Model    | T5 token length | VAE                                                          | 2K/4K |
-|----------|-----------------|--------------------------------------------------------------|-------|
-| PixArt-Σ | 300             | [SDXL](https://huggingface.co/madebyollin/sdxl-vae-fp16-fix) | ✅     |
-| PixArt-α | 120             | [SD1.5](https://huggingface.co/stabilityai/sd-vae-ft-ema)    | ❌     |
-
-| Model    | Sample-1                                                                                                                                                      | Sample-2                                                                                                                                                      | Sample-3                                                                                                                                                      |
-|----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| PixArt-Σ | <img src="https://raw.githubusercontent.com/PixArt-alpha/PixArt-sigma-project/master/static/images/samples/compare_simga_alpha/sample1%CE%A3.webp" width=256> | <img src="https://raw.githubusercontent.com/PixArt-alpha/PixArt-sigma-project/master/static/images/samples/compare_simga_alpha/sample2%CE%A3.webp" width=512> | <img src="https://raw.githubusercontent.com/PixArt-alpha/PixArt-sigma-project/master/static/images/samples/compare_simga_alpha/sample3%CE%A3.webp" width=512> |
-| PixArt-α | <img src="https://raw.githubusercontent.com/PixArt-alpha/PixArt-sigma-project/master/static/images/samples/compare_simga_alpha/sample1%CE%B1.webp" width=256> | <img src="https://raw.githubusercontent.com/PixArt-alpha/PixArt-sigma-project/master/static/images/samples/compare_simga_alpha/sample2%CE%B1.webp" width=512> | <img src="https://raw.githubusercontent.com/PixArt-alpha/PixArt-sigma-project/master/static/images/samples/compare_simga_alpha/sample3%CE%B1.webp" width=512> |
-| Prompt   | Close-up, gray-haired, bearded man in 60s, observing passersby, in wool coat and **brown beret**, glasses, cinematic.                                         | Body shot, a French woman, Photography, French Streets background, backlight, rim light, Fujifilm.                                                            | Photorealistic closeup video of two pirate ships battling each other as they sail inside **a cup of coffee**.                                                 |
-
-<details><summary>Prompt Details</summary>Sample-1 full prompt: An extreme close-up of an gray-haired man with a beard in his 60s, he is deep in thought pondering the history of the universe as he sits at a cafe in Paris, his eyes focus on people offscreen as they walk as he sits mostly motionless, he is dressed in a wool coat suit coat with a button-down shirt , he wears a **brown beret** and glasses and has a very professorial appearance, and the end he offers a subtle closed-mouth smile as if he found the answer to the mystery of life, the lighting is very cinematic with the golden light and the Parisian streets and city in the background, depth of field, cinematic 35mm film.</details>
 
 # 🔧 Dependencies and Installation
 
-- Python >= 3.9 (Recommend to use [Anaconda](https://www.anaconda.com/download/#linux) or [Miniconda](https://docs.conda.io/en/latest/miniconda.html))
-- [PyTorch >= 2.0.1+cu11.7](https://pytorch.org/)
+- We provide an example conda environment setting:
 
 ```bash
-conda create -n pixart python==3.9.0
-conda activate pixart
+conda create -n litt2i python==3.9.0
+conda activate litt2i
 conda install pytorch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2 pytorch-cuda=11.7 -c pytorch -c nvidia
 
-git clone https://github.com/PixArt-alpha/PixArt-sigma.git
-cd PixArt-sigma
 pip install -r requirements.txt
 ```
 
----
+
+
 # 🔥 How to Train
-## 1. PixArt Training
 
-**First of all.**
+## 1. LiT (T2I Mode) Training
 
-We start a new repo to build a more user friendly and more compatible codebase. The main model structure is the same as PixArt-α, 
-you can still develop your function base on the [original repo](https://github.com/PixArt-alpha/PixArt-alpha). 
-lso, **This repo will support PixArt-alpha in the future**.
+Our LiT basically follow the training pipeline of the famous and splendid work [PixArt](https://github.com/PixArt-alpha/PixArt-sigma?tab=readme-ov-file#-how-to-train). Thanks to the authors for their remarkable contribution and generous open-source spirit!
 
-> [!TIP]  
-> **Now you can train your model without prior feature extraction**.
-> We reform the data structure in PixArt-α code base, so that everyone can start to **train & inference & visualize**
-at the very beginning without any pain. 
+### 1.1 Downloading the [PixArt](https://github.com/PixArt-alpha/PixArt-sigma?tab=readme-ov-file#-how-to-train) toy dataset
 
+Download the [PixArt toy dataset](https://huggingface.co/datasets/PixArt-alpha/pixart-sigma-toy-dataset) first.
 
-### 1.1 Downloading the toy dataset
+```bash
+git lfs install
+git clone https://huggingface.co/datasets/PixArt-alpha/pixart-sigma-toy-dataset
+```
 
-Download the [toy dataset](https://huggingface.co/datasets/PixArt-alpha/pixart-sigma-toy-dataset) first.
 The dataset structure for training is:
 
 ```
@@ -147,6 +73,9 @@ Optional(👇)
 ```
 
 ### 1.2 Download pretrained checkpoint
+
+Our LiT shares the pretrained VAE and T5 text encoder with PixArt. You can download them using the script below.
+
 ```bash
 # SDXL-VAE, T5 checkpoints
 git lfs install
@@ -156,142 +85,155 @@ git clone https://huggingface.co/PixArt-alpha/pixart_sigma_sdxlvae_T5_diffusers 
 python tools/download.py # environment eg. HF_ENDPOINT=https://hf-mirror.com can use for HuggingFace mirror
 ```
 
-### 1.3 You are ready to train!
-Selecting your desired config file from [config files dir](configs/pixart_sigma_config).
+### 1.3 Train LiT
+
+**LiT Training scripts:**
 
 ```bash
-python -m torch.distributed.launch --nproc_per_node=1 --master_port=12345 \
-          train_scripts/train.py \
-          configs/pixart_sigma_config/PixArt_sigma_xl2_img512_internalms.py \
-          --load-from output/pretrained_models/PixArt-Sigma-XL-2-512-MS.pth \
-          --work-dir output/your_first_pixart-exp \
-          --debug
+CONFIGS=configs/lit_config/lit_xl2_img512_internalms_distillation.py
+PRETRAINED='output/pretrained_models/PixArt-Sigma-XL-2-512-MS.pth'
+WORKDIR='output/lit-xl-2-512'
+
+python -m torch.distributed.launch --nproc_per_node=1 --master_port=16625 \
+        train_scripts/train_distillation_mean_var_autoresume.py \
+        $CONFIGS \
+        --load-from $PRETRAINED \
+        --work-dir $WORKDIR \
+        --auto_resume \
+        --debug
 ```
 
----
-# 💻 How to Test
-## 1. Quick start with [Gradio](https://www.gradio.app/guides/quickstart)
 
-To get started, first install the required dependencies. Make sure you've downloaded the checkpoint files 
-from [models(coming soon)](https://huggingface.co/PixArt-alpha/PixArt-Sigma) to the `output/pretrained_models` folder, 
-and then run on your local machine:
+
+
+
+---
+
+# 💻 How to Test (GenEval Benchmark)
+
+## 1. Pretrained LiT-XL/2 for Class-conditional Image Generation
+
+First, you can conveniently download our pre-trained LiT models from the link above:
+
+| LiT Model                                                    | Attention | Image Resolution | GenEval |
+| ------------------------------------------------------------ | --------- | ---------------- | ------- |
+| [LiT_512.pth](https://huggingface.co/techmonsterwang/LiT/resolve/main/lit_512_finetune_step_106000_t2i.pth?download=true) | Linear    | 512x512          | 0.47    |
+| [LiT_1024.pth](https://huggingface.co/techmonsterwang/LiT/resolve/main/lit_1024_finetune_step_155000_t2i.pth?download=true) | Linear    | 1024x1024        | 0.48    |
+
+
+
+## 2. GenEval Evaluation
+
+We provide simple evaluation scripts for LiT (512×512 and 1024×1024). 
+
+First, you can turn to the evaluation code:
+
+```
+cd evaluation
+cd geneval
+```
+
+
+
+**For LiT-512 model:**
+
+### 2.1 Generate images:
 
 ```bash
-# SDXL-VAE, T5 checkpoints
-git lfs install
-git clone https://huggingface.co/PixArt-alpha/pixart_sigma_sdxlvae_T5_diffusers output/pixart_sigma_sdxlvae_T5_diffusers
-
-# PixArt-Sigma checkpoints
-python tools/download.py
-
-# demo launch
-python scripts/interface.py --model_path output/pretrained_models/PixArt-Sigma-XL-2-512-MS.pth --image_size 512 --port 11223
+python generation/generate_lit.py \
+"/path/to/LiT/Evaluation/geneval/prompts/evaluation_metadata.jsonl" \
+--pipeline_load_from "/path/to/LiT/output/pretrained_models/pixart_sigma_sdxlvae_T5_diffusers" \
+--model_path "/path/to/LiT/output/pretrained_models/LiT_512.pth" \
+--image_size 512 --linear \
+--outdir "/path/to/LiT/Evaluation/geneval/image_folder/lit_512_images"
 ```
 
-## 2. Integration in diffusers
+### 2.2 Evaluate images:
 
-> [!IMPORTANT]  
-> Upgrade your `diffusers` to make the `PixArtSigmaPipeline` available!
-> ```bash
-> pip install git+https://github.com/huggingface/diffusers
-> ```
-> 
-> For `diffusers<0.28.0`, check this [script](scripts/diffusers_patches.py) for help.
-```python
-import torch
-from diffusers import Transformer2DModel, PixArtSigmaPipeline
-
-device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
-weight_dtype = torch.float16
-
-transformer = Transformer2DModel.from_pretrained(
-    "PixArt-alpha/PixArt-Sigma-XL-2-1024-MS", 
-    subfolder='transformer', 
-    torch_dtype=weight_dtype,
-    use_safetensors=True,
-)
-pipe = PixArtSigmaPipeline.from_pretrained(
-    "PixArt-alpha/pixart_sigma_sdxlvae_T5_diffusers",
-    transformer=transformer,
-    torch_dtype=weight_dtype,
-    use_safetensors=True,
-)
-pipe.to(device)
-
-# Enable memory optimizations.
-# pipe.enable_model_cpu_offload()
-
-prompt = "A small cactus with a happy face in the Sahara desert."
-image = pipe(prompt).images[0]
-image.save("./catcus.png")
-```
-
-## 3. PixArt Demo
 ```bash
-pip install git+https://github.com/huggingface/diffusers
-
-# PixArt-Sigma 1024px
-DEMO_PORT=12345 python app/app_pixart_sigma.py
-
-# PixArt-Sigma One step Sampler(DMD)
-DEMO_PORT=12345 python app/app_pixart_dmd.py
+python evaluation/evaluate_images.py \
+    "/path/to/LiT/Evaluation/geneval/image_folder/lit_512_images" \
+    --outfile "/path/to/LiT/Evaluation/geneval/results_folder/lit_512/results.jsonl" \
+    --model-path "/path/to/LiT/Evaluation/geneval/object_detector_folder"
 ```
-Let's have a look at a simple example using the `http://your-server-ip:12345`.
 
+### 2.3 Summary Score:
 
-## 4. Convert .pth checkpoint into diffusers version
-Directly download from [Hugging Face](https://huggingface.co/PixArt-alpha/PixArt-Sigma-XL-2-1024-MS)
-
-or run with:
 ```bash
-pip install git+https://github.com/huggingface/diffusers
-
-python tools/convert_pixart_to_diffusers.py --orig_ckpt_path output/pretrained_models/PixArt-Sigma-XL-2-1024-MS.pth --dump_path output/pretrained_models/PixArt-Sigma-XL-2-1024-MS --only_transformer=True --image_size=1024 --version sigma
+python evaluation/summary_scores.py "/share/project/wangjiahao/Evaluation/geneval/results_folder/lit_512/results.jsonl"
 ```
 
----
-# ⏬ Available Models
-All models will be automatically downloaded [here](#12-download-pretrained-checkpoint). You can also choose to download manually from this [url](https://huggingface.co/PixArt-alpha/PixArt-Sigma).
 
-| Model            | #Params | Checkpoint path                                                                                                                                                                                                                            | Download in OpenXLab |
-|:-----------------|:--------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------|
-| T5 & SDXL-VAE    | 4.5B    | Diffusers: [pixart_sigma_sdxlvae_T5_diffusers](https://huggingface.co/PixArt-alpha/pixart_sigma_sdxlvae_T5_diffusers)                                                                                                                      | [coming soon]( )     |
-| PixArt-Σ-256     | 0.6B    | pth: [PixArt-Sigma-XL-2-256x256.pth](https://huggingface.co/PixArt-alpha/PixArt-Sigma/blob/main/PixArt-Sigma-XL-2-256x256.pth) <br/> Diffusers: [PixArt-Sigma-XL-2-256x256](https://huggingface.co/PixArt-alpha/PixArt-Sigma-XL-2-256x256) | [coming soon]( )     |
-| PixArt-Σ-512     | 0.6B    | pth: [PixArt-Sigma-XL-2-512-MS.pth](https://huggingface.co/PixArt-alpha/PixArt-Sigma/blob/main/PixArt-Sigma-XL-2-512-MS.pth) <br/> Diffusers: [PixArt-Sigma-XL-2-512-MS](https://huggingface.co/PixArt-alpha/PixArt-Sigma-XL-2-512-MS)     | [coming soon]( )     |
-| PixArt-α-512-DMD | 0.6B    | Diffusers: [PixArt-Alpha-DMD-XL-2-512x512](https://huggingface.co/PixArt-alpha/PixArt-Alpha-DMD-XL-2-512x512)                                                                                                                              | [coming soon]( )     |
-| PixArt-Σ-1024    | 0.6B    | pth: [PixArt-Sigma-XL-2-1024-MS.pth](https://huggingface.co/PixArt-alpha/PixArt-Sigma/blob/main/PixArt-Sigma-XL-2-1024-MS.pth) <br/> Diffusers: [PixArt-Sigma-XL-2-1024-MS](https://huggingface.co/PixArt-alpha/PixArt-Sigma-XL-2-1024-MS) | [coming soon]( )     |
-| PixArt-Σ-2K      | 0.6B    | pth: [PixArt-Sigma-XL-2-2K-MS.pth](https://huggingface.co/PixArt-alpha/PixArt-Sigma/blob/main/PixArt-Sigma-XL-2-2K-MS.pth) <br/> Diffusers: [PixArt-Sigma-XL-2-2K-MS](https://huggingface.co/PixArt-alpha/PixArt-Sigma-XL-2-2K-MS)         | [coming soon]( )     |
 
----
-## 💪To-Do List
-We will try our best to release
+**For LiT-1024 model:**
 
-- [x] Training code
-- [x] Inference code
-- [x] Inference code of One Step Sampling with [DMD](https://arxiv.org/abs/2311.18828) 
-- [x] Model zoo (256/512/1024/2K)
-- [x] Diffusers (for fast experience)
-- [x] Training code of One Step Sampling with [DMD](https://arxiv.org/abs/2311.18828) 
-- [x] Diffusers (stable official version: https://github.com/huggingface/diffusers/pull/7654)
-- [x] LoRA training & inference code
-- [ ] Model zoo (KV Compress...)
-- [ ] ControlNet training & inference code
+### 2.4 Generate images:
 
----
-# 🤗Acknowledgements
-- Thanks to [PixArt-α](https://github.com/PixArt-alpha/PixArt-alpha), [DiT](https://github.com/facebookresearch/DiT) and [OpenDMD](https://github.com/Zeqiang-Lai/OpenDMD) for their wonderful work and codebase!
-- Thanks to [Diffusers](https://github.com/huggingface/diffusers) for their wonderful technical support and awesome collaboration!
-- Thanks to [Hugging Face](https://github.com/huggingface) for sponsoring the nicely demo!
+```bash
+python generation/generate_lit.py \
+"/path/to/LiT/Evaluation/geneval/prompts/evaluation_metadata.jsonl" \
+--pipeline_load_from "/path/to/LiT/output/pretrained_models/pixart_sigma_sdxlvae_T5_diffusers" \
+--model_path "/path/to/LiT/output/pretrained_models/LiT_1024.pth" \
+--image_size 1024 --linear \
+--outdir "/path/to/LiT/Evaluation/geneval/image_folder/lit_1024_images"
+```
 
-# 📖BibTeX
-    @misc{chen2024pixartsigma,
-      title={PixArt-\Sigma: Weak-to-Strong Training of Diffusion Transformer for 4K Text-to-Image Generation},
-      author={Junsong Chen and Chongjian Ge and Enze Xie and Yue Wu and Lewei Yao and Xiaozhe Ren and Zhongdao Wang and Ping Luo and Huchuan Lu and Zhenguo Li},
-      year={2024},
-      eprint={2403.04692},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV}
+### 2.5 Evaluate images:
 
-## Star History
+```bash
+python evaluation/evaluate_images.py \
+    "/path/to/LiT/Evaluation/geneval/image_folder/lit_1024_images" \
+    --outfile "/path/to/LiT/Evaluation/geneval/results_folder/lit_1024/results.jsonl" \
+    --model-path "/path/to/LiT/Evaluation/geneval/object_detector_folder"
+```
 
-[![Star History Chart](https://api.star-history.com/svg?repos=PixArt-alpha/PixArt-Sigma&type=Date)](https://star-history.com/#PixArt-alpha/PixArt-Sigma&Date)
+### 2.6 Summary Score:
+
+```bash
+python evaluation/summary_scores.py "/path/to/LiT/Evaluation/geneval/results_folder/lit_1024/results.jsonl"
+```
+
+
+
+# ⏬ LiT Laptop Deployment
+
+We recommend the following conda environment setting:
+
+```bash
+pip install gradio==4.43.0
+
+pip install diffusers==0.28.0
+pip install huggingface_hub==0.25.2
+
+pip install -U bitsandbytes
+pip install --upgrade accelerate
+
+# 下载 triton： https://github.com/PrashantSaikia/Triton-for-Windows
+pip install triton-2.0.0-cp310-cp310-win_amd64.whl
+```
+
+We provide an example bash command for deploying LiT-1024 offline on a Windows laptop equipped with a 4090 GPU:
+
+```bash
+python scripts/interface_linear_8_bits_text_16_bits_diff_win.py --model_path output/pretrained_models/lit_1024.pth --image_size 1024 --port 10097
+
+# please see the website at: http://10.140.1.150:10057/ (the compute node you use + port)
+```
+
+We provide an offline deployment demo:
+
+<video src="https://www.youtube.com/watch?v=noOcUF76ExI"></video>
+
+
+
+## BibTeX
+
+```bibtex
+@article{wang2025lit,
+  title={LiT: Delving into a Simplified Linear Diffusion Transformer for Image Generation},
+  author={Wang, Jiahao and Kang, Ning and Yao, Lewei and Chen, Mengzhao and Wu, Chengyue and Zhang, Songyang and Xue, Shuchen and Liu, Yong and Wu, Taiqiang and Liu, Xihui and others},
+  journal={arXiv preprint arXiv:2501.12976},
+  year={2025}
+}
+```
+
