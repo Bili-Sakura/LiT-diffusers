@@ -15,3 +15,12 @@ class2image/thr_scripts/
 class2image/slurm/
 class2image/slurm_eval/
 
+text2image/slurm/
+text2image/test_gpu.py
+text2image/latency/
+
+
+
+
+
+
