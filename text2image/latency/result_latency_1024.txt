@@ -1,2 +1,0 @@
-PixArtLinearMS_XL_2_deploy: 3925.51 ms
-PixArtMS_XL_2: 4380.59 ms
