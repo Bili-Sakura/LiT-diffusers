@@ -85,7 +85,7 @@ git clone https://huggingface.co/PixArt-alpha/pixart_sigma_sdxlvae_T5_diffusers 
 python tools/download.py # environment eg. HF_ENDPOINT=https://hf-mirror.com can use for HuggingFace mirror
 ```
 
-### 1.3 Train LiT
+### 1.3 Train LiT: An Example
 
 **LiT Training scripts:**
 
@@ -95,7 +95,7 @@ PRETRAINED='output/pretrained_models/PixArt-Sigma-XL-2-512-MS.pth'
 WORKDIR='output/lit-xl-2-512'
 
 python -m torch.distributed.launch --nproc_per_node=1 --master_port=16625 \
-        train_scripts/train_distillation_mean_var_autoresume.py \
+        train_scripts/train_distillation_mean_var.py \
         $CONFIGS \
         --load-from $PRETRAINED \
         --work-dir $WORKDIR \
