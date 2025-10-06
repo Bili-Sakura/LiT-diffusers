@@ -17,12 +17,12 @@ load_from = "output/pretrained_models/PixArt-Sigma-XL-2-512-MS.pth"  # https://h
 teacher_load_from = "output/pretrained_models/PixArt-Sigma-XL-2-512-MS.pth"
 
 # 3) data or extracted features (vae for image, T5 for caption and sharegpt4v caption):
-InternImgs = "/mnt/hwfile/gveval/wangjiahao/PixArt-linear/pixart-sigma-toy-dataset/InternImgs"
-img_sdxl_vae_features_256resolution_ms_new = "/mnt/hwfile/gveval/wangjiahao/PixArt-linear/pixart-sigma-toy-dataset/InternData/img_sdxl_vae_features_256resolution_new"
-img_sdxl_vae_features_512resolution_ms_new = "/mnt/hwfile/gveval/wangjiahao/PixArt-linear/pixart-sigma-toy-dataset/InternData/img_sdxl_vae_features_512resolution_new"
-img_sdxl_vae_features_1024resolution_ms_new = "/mnt/hwfile/gveval/wangjiahao/PixArt-linear/pixart-sigma-toy-dataset/InternData/img_sdxl_vae_features_1024resolution_new"
-caption_features_new = "/mnt/hwfile/gveval/wangjiahao/PixArt-linear/pixart-sigma-toy-dataset/InternData/caption_features_new"
-sharegpt4v_caption_features_new = "/mnt/hwfile/gveval/wangjiahao/PixArt-linear/pixart-sigma-toy-dataset/InternData/sharegpt4v_caption_features_new"
+InternImgs = "/pixart-sigma-toy-dataset/InternImgs"
+img_sdxl_vae_features_256resolution_ms_new = "/pixart-sigma-toy-dataset/InternData/img_sdxl_vae_features_256resolution_new"
+img_sdxl_vae_features_512resolution_ms_new = "/pixart-sigma-toy-dataset/InternData/img_sdxl_vae_features_512resolution_new"
+img_sdxl_vae_features_1024resolution_ms_new = "/pixart-sigma-toy-dataset/InternData/img_sdxl_vae_features_1024resolution_new"
+caption_features_new = "/pixart-sigma-toy-dataset/InternData/caption_features_new"
+sharegpt4v_caption_features_new = "/pixart-sigma-toy-dataset/InternData/sharegpt4v_caption_features_new"
 
 
 
