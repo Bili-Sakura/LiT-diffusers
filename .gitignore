@@ -19,6 +19,7 @@ text2image/slurm/
 text2image/test_gpu.py
 text2image/latency/
 text2image/configs/pixart_linear_config/
+text2image/train_scripts/train_distillation_mean_var_autoresume.py
 
 
 
