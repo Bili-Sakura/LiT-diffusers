@@ -17,7 +17,7 @@ from transformers import T5EncoderModel, T5Tokenizer
 from diffusion.model.utils import prepare_prompt_ar
 from diffusion import IDDPM, DPMS, SASolverSampler
 from tools.download import find_model
-from diffusion.model.nets import PixArtMS_XL_2, PixArt_XL_2, PixArtLinearMS_XL_2
+from diffusion.model.nets import PixArtMS_XL_2, PixArt_XL_2, PixArtLinearMS_XL_2_deploy
 from diffusion.data.datasets import get_chunks
 import diffusion.data.datasets.utils as ds_utils
 
@@ -154,7 +154,7 @@ if __name__ == '__main__':
     micro_condition = True if args.version == 'alpha' and args.image_size == 1024 else False
     if args.image_size in [512, 1024, 2048] or args.version == 'sigma':
         if args.linear:
-            model = PixArtLinearMS_XL_2(
+            model = PixArtLinearMS_XL_2_deploy(
                 input_size=latent_size,
                 pe_interpolation=pe_interpolation,
                 micro_condition=micro_condition,

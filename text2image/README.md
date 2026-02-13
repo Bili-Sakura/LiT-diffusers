@@ -195,6 +195,69 @@ python evaluation/summary_scores.py "/path/to/LiT/Evaluation/geneval/results_fol
 
 
 
+
+# ⏬ LiT Inference
+
+We recommend the following conda environment setting:
+
+```bash
+git clone https://github.com/techmonsterwang/LiT.git
+cd LiT
+
+conda create -n lit python=3.10 -y
+conda activate lit
+
+cd text2image
+
+
+
+pip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2
+
+pip install --no-cache-dir --only-binary=:all: \
+  "mmcv-full==1.7.2" \
+  -f https://download.openmmlab.com/mmcv/dist/cu117/torch2.0.0/index.html
+
+pip install -r requirements.txt
+
+pip install xformers==0.0.20
+
+
+pip install diffusers==0.28.0
+pip install huggingface_hub==0.25.2
+
+
+
+# 下载：预训练权重
+# SDXL-VAE, T5 checkpoints
+conda install -c conda-forge git-lfs
+
+git lfs install
+git clone https://huggingface.co/PixArt-alpha/pixart_sigma_sdxlvae_T5_diffusers output/pretrained_models/pixart_sigma_sdxlvae_T5_diffusers
+
+# LiT checkpoints
+cd output
+cd pretrained_models
+
+wget https://huggingface.co/techmonsterwang/LiT/resolve/main/lit_512_finetune_step_106000_t2i.pth?download=true
+
+
+mv 'lit_512_finetune_step_106000_t2i.pth?download=true' lit_512.pth
+
+cd ..
+cd ..
+```
+
+We provide an example bash command for LiT-512 inference:
+
+```bash
+python scripts/inference_linear.py --pipeline_load_from '/path/to/LiT/text2image/output/pretrained_models/pixart_sigma_sdxlvae_T5_diffusers' --linear --model_path output/pretrained_models/lit_512.pth --image_size 512
+
+# You can find the generated images here: /path/to/LiT/text2image/output/linear/...
+```
+
+
+
+
 # ⏬ LiT Laptop Deployment
 
 We recommend the following conda environment setting:
