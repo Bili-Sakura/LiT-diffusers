@@ -1,96 +1,79 @@
-# LiT: Delving into a Simple Linear Diffusion Transformer for Image Generation<br>
+# LiT Diffusers Integration
 
-<div align="center">
-  <a href="https://techmonsterwang.github.io/LiT_page/"><img src="https://img.shields.io/static/v1?label=Project%20Page&message=Github&color=blue&logo=github-pages"></a> &ensp;
-  <a href="https://arxiv.org/pdf/2501.12976"><img src="https://img.shields.io/static/v1?label=Paper&message=Arxiv:LiT&color=red&logo=arxiv"></a> &ensp;
-  <a href="https://www.youtube.com/watch?v=noOcUF76ExI&t=1s"><img src="https://img.shields.io/static/v1?label=Demo&message=Youtube&color=pink&logo=NewPipe"></a> &ensp;
+This repository contains a Diffusers-style implementation of **LiT** (Linear Diffusion Transformer). The legacy standalone training, preprocessing, sampling, YAML config, and utility codepaths have been removed so the remaining tree mirrors the package boundaries used by `huggingface/diffusers`.
 
-</div>
+## Package layout
 
----
+- `src/diffusers/models/transformers/transformer_lit_c2i.py`:
+  `LiTC2ITransformer2DModel`, a class-conditional linear DiT backbone.
+- `src/diffusers/models/transformers/transformer_lit_t2i.py`:
+  `LiTT2ITransformer2DModel`, a text-to-image linear PixArt-style backbone.
+- `src/diffusers/pipelines/lit/pipeline_lit_c2i.py`:
+  `LiTC2IPipeline` for class-conditional image generation.
+- `src/diffusers/pipelines/lit/pipeline_lit_t2i.py`:
+  `LiTT2IPipeline` for text-to-image generation with T5 conditioning.
+- `scripts/convert_lit_c2i_to_diffusers.py` and `scripts/convert_lit_t2i_to_diffusers.py`:
+  convert original LiT checkpoints into Diffusers pipeline directories.
+- `scripts/sample_lit_c2i.py` and `scripts/sample_lit_t2i.py`:
+  sample from converted pipelines.
 
-This repo provides a simple PyTorch implementation for training and testing **LiT**, covering both **[class-conditional (C2I)](class2image/README.md)** and **[text-to-image (T2I)](text2image/README.md)** tasks.
+## Install
 
-> [**LiT: Delving into a Simple Linear Diffusion Transformer for Image Generation**](https://github.com/techmonsterwang/LiT)<br>
-> [Jiahao Wang](https://scholar.google.com/citations?user=QjVR3UUAAAAJ&hl=zh-CN)&#8224;, [Ning Kang](https://openreview.net/profile?id=~Ning_Kang2), [Lewei Yao](https://scholar.google.com/citations?user=hqDyTg8AAAAJ&hl=en), [Mengzhao Chen](https://chenmnz.github.io/), [Chengyue Wu](https://hills-code.github.io/), [Songyang Zhang](https://www.zhangsongyang.com/), [Shuchen Xue](https://scxue.github.io/), [Yong Liu](https://yongliu20.github.io/), [Taiqiang Wu](https://wutaiqiang.github.io/), [Xihui Liu](https://xh-liu.github.io/), [Kaipeng Zhang](https://kpzhang93.github.io/), [Shifeng Zhang](https://openreview.net/profile?id=~Shifeng_Zhang5), [Wenqi Shao](https://wqshao126.github.io/), [Zhenguo Li](https://scholar.google.com/citations?user=XboZC1AAAAAJ)&#8224;, [Ping Luo](http://luoping.me/)&#8224;, 
->
-> <br>HKU, Shanghai AI Lab, Huawei Noah’s Ark Lab, UCAS, THUsz<br>
+```bash
+pip install -e ".[dev]"
+```
 
----
+## Convert a checkpoint
 
+Class-conditional:
 
+```bash
+python scripts/convert_lit_c2i_to_diffusers.py \
+  --checkpoint checkpoints/lit_xl_256.pt \
+  --output lit-xl-256-diffusers \
+  --model-size lit-xl-2
+```
 
-# 🔥🔥News !!
+Text-to-image:
 
-- (✅ New) Oct. 7, 2025. 💥 [LiT code and pretrained models](https://github.com/techmonsterwang/LiT) is released!!
-- (✅ New) June. 26, 2025. 💥 LiT is accepted by ICCV 2025!!
-- (✅ New) Jan. 22, 2025. 💥 [LiT paper](https://arxiv.org/pdf/2501.12976) is released!!
+```bash
+python scripts/convert_lit_t2i_to_diffusers.py \
+  --checkpoint checkpoints/lit_t2i_xl.pth \
+  --output lit-t2i-xl-diffusers \
+  --model-size lit-xl-2
+```
 
----
+## Sample
 
+Class-conditional:
 
+```bash
+python scripts/sample_lit_c2i.py \
+  --model lit-xl-256-diffusers \
+  --class-label 207 \
+  --height 256 \
+  --width 256 \
+  --num-inference-steps 50 \
+  --guidance-scale 4.0
+```
 
-#  🔥🔥What is LiT?
+Text-to-image:
 
-![method1](assets/teaser.png)
+```bash
+python scripts/sample_lit_t2i.py \
+  --model lit-t2i-xl-diffusers \
+  --prompt "A small cactus with a happy face in the Sahara desert." \
+  --height 512 \
+  --width 512 \
+  --num-inference-steps 20 \
+  --guidance-scale 4.5
+```
 
-LiT is a systematic solution that helps you quickly and safely convert a pretrained DiT into a linear DiT.
+## Upstreaming to Diffusers
 
-![method1](assets/latency_gpumem.png)
+Copy the files under `src/diffusers` into the matching locations in the `huggingface/diffusers` repository and add the classes to Diffusers' lazy import tables. The module names and save/load artifacts are aligned with Diffusers package conventions.
 
-
-
-LiT provides five practical guidelines, serving as building blocks that offer empirical insights to the community.
-
-![method1](assets/guidelines.png)
-
-Guideline 1: Simply adding a depth-wise convolution in linear attention is sufficient for DiT-based image generation.
-
-Guideline 2: Using few heads in the linear attention increases computation but not latency.
-
-![method1](assets/free_lunch.png)
-
-Guideline 3: Linear diffusion Transformer should be initialized from a converged DiT.
-
-Guideline 4: Projection matrices of query, key, value, and output in linear attention should be initialized randomly.
-
-Guideline 5: Hybrid distillation is neccessary for student linear diffusion Transformer. We distill not only the predicted noise but also variances of the reverse diffusion process, but in a moderate way.
-
-
-
-
-
-#  💡Class-conditional Image Generation
-
-We provide an [instruction](class2image/README.md) for class-conditional image generation using LiT.
-
-
-
-
-
-#  💡Text-to-image Generation
-
-We provide an [instruction](text2image/README.md) for text-to-image generation using LiT. 
-
-
-
-
-
-# 🤗 Acknowledgements
-
-We sincerely thank the following excellent codebases for their generous open-source spirit. We borrowed parts of their code.
-
-- [PixArt-α](https://github.com/PixArt-alpha/PixArt-alpha)
-- [PixArt-Σ](https://github.com/PixArt-alpha/PixArt-sigma)
-- [DiT](https://github.com/facebookresearch/DiT)
-- [LinFusion](https://github.com/Huage001/LinFusion)
-- [Flattened Transformer](https://github.com/LeapLabTHU/FLatten-Transformer)
-
-
-
-
-
-# 📖 BibTeX
+## Citation
 
 ```bibtex
 @article{wang2025lit,
@@ -101,3 +84,6 @@ We sincerely thank the following excellent codebases for their generous open-sou
 }
 ```
 
+## License
+
+This project is licensed under the Apache-2.0 license.

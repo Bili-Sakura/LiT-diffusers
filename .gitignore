@@ -1,28 +1,60 @@
-# pyc
+# Byte-compiled / optimized / DLL files
 __pycache__/
+*.py[cod]
+*$py.class
 
-# DiT
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
 
-class2image/visualization/
-class2image/visualization_register/
-class2image/visualization_bn/
-class2image/visualization_free/
-class2image/gpumem/
-class2image/gpumem_scripts/
-class2image/latency_results/
-class2image/diffusion_distillation/
-class2image/thr_scripts/
-class2image/slurm/
-class2image/slurm_eval/
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
 
-text2image/slurm/
-text2image/test_gpu.py
-text2image/latency/
-text2image/configs/pixart_linear_config/
-text2image/train_scripts/train_distillation_mean_var_autoresume.py
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
 
+# Ruff
+.ruff_cache/
 
-
-
-
-
+# Project artifacts
+/checkpoints
+/workdir
+/datasets
+/wandb
+/samples
+*.png
+*.jpg
